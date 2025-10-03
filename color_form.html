@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+            background-color: #075569;
+            color: white;
+            padding-left: 10px;
+            }
+        .submit,.reset{
+            background-color: #D64D09;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <form action="" style="text-align: justify;">
+        <h1><center>Application Form</center></h1>
+        <label for="text">First Name:</label>
+        <input type="text" name="text">
+        <label for="text">Last Name:</label>
+        <input type="text" name="text">
+
+        <br><br>
+        <label for="date">Date of Birth:</label>
+        <input type="date">
+        <label for="number">Age:</label>
+        <input type="number" name="number">
+        <br><br>
+        <label for="Gender">Gender</label>
+        <select name="gender" id="">
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+        <label for="email">Email Address</label>
+        <input type="email" name="email" placeholder="Enter your Email">
+        <br><br>
+        
+        <label for="Postion">Postion Available:</label>
+        <input type="radio" name="Postion" value="Junior">Junior Developer
+        <input type="radio" name="Postion" value="Mid-level">Mid-level Developer
+        <input type="radio" name="Postion" value="senior">Senior Developer
+        <br><br>
+        <label for="Programming">Programming Language:</label>
+        <input type="checkbox" value="java" name="Programming">Java
+        <input type="checkbox" value="javascript" name="Programming">javascript
+        <input type="checkbox" value="python" name="Programming"> Python
+
+        <br><br>
+        <label for="password">Passsword:</label>
+        <input type="password" name="password">
+        <label for="password">Confirm Password</label>
+        <input type="password" name="password">
+        <br><br>
+        <input type="submit" class="submit">
+        <input type="reset" class="reset">
+
+    </form>
+</body>
+</html>
